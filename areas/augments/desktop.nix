@@ -48,7 +48,7 @@ in {
   #   enable = true;
   #   binfmt = true;
   # };
-  # services.flatpak.enable = true;
+  services.flatpak.enable = true;
   programs.dconf.enable = true;
   programs.nix-ld.enable = true;
 
