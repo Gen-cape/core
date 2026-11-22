@@ -80,6 +80,11 @@ enabled = true
 style = "slide"
 duration_ms = 400
 
+[[window_rule]]
+match.app_id = "^lantern-toss$"
+default_floating = true
+default_focused = true
+
 [keybinds]
 "Mod+Ctrl+S" = { action = "spawn sh -c 'satty-screenshot'", repeat = false }
 "Mod+Shift+G" = { action = "workspace-set-layout toggle", repeat = false }
