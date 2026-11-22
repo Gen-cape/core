@@ -44,7 +44,9 @@ audio/webm=org.gnome.Decibels.desktop
 x-scheme-handler/affine=affine.desktop
 x-scheme-handler/obsidian=md.obsidian.Obsidian.desktop
 x-scheme-handler/ton=org.telegram.desktop.desktop
+x-scheme-handler/heroic=com.heroicgameslauncher.hgl.desktop
 
 [Added Associations]
 x-scheme-handler/obsidian=md.obsidian.Obsidian.desktop;
 x-scheme-handler/ton=org.telegram.desktop.desktop;
+x-scheme-handler/heroic=com.heroicgameslauncher.hgl.desktop;
