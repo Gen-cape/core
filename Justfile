@@ -19,6 +19,8 @@ home:
 # Switch both system and home-manager
 all:
     nh os switch . && nh home switch .
+all-boot:
+    nh os boot . && nh home switch .
 # Deep clean via nh
 clean:
     nh clean all
