@@ -1,4 +1,4 @@
-config_version = 16
+config_version = 20
 
 [accessibility]
 ui_scale = 1.2
@@ -196,10 +196,10 @@ wallpaper_scheme = "m3-rainbow"
         "ghostty",
         "kcolorscheme",
         "kitty",
+        "luciole",
         "mango",
         "qt",
         "scroll",
-        "starship",
         "wezterm"
     ]
     community_ids = [
@@ -215,6 +215,7 @@ wallpaper_scheme = "m3-rainbow"
         "fastfetch",
         "zathura",
         "fzf",
+        "starship",
         "yazi"
     ]
 

@@ -34,30 +34,30 @@ format = "[ ](bold green) [$path]($style) "
 
 [palettes.noctalia]
 # Standard colors
-blue      = "#e3badb"
+blue      = "#a0cfcc"
 red       = "#ffb4ab"
-green     = "#b5c4ff"
-yellow    = "#c2c5dd"
-cyan      = "#c2c5dd"
-magenta   = "#b5c4ff"
-white     = "#e2e2e2"
+green     = "#a7d474"
+yellow    = "#bfcbad"
+cyan      = "#d9c4a0"
+magenta   = "#7cda9b"
+white     = "#c6c6c6"
 black     = "#474747"
 
 # Extended palette (Catppuccin-compatible names)
-rosewater = "#c2c5dd"
-flamingo  = "#ffb4ab"
-pink      = "#b5c4ff"
-mauve     = "#b5c4ff"
-maroon    = "#ffb4ab"
-peach     = "#c2c5dd"
-teal      = "#c2c5dd"
-sky       = "#c2c5dd"
-sapphire  = "#e3badb"
-lavender  = "#b5c4ff"
+rosewater = "#ccdeb3"
+flamingo  = "#ffcbc5"
+pink      = "#5bf29a"
+mauve     = "#7cda9b"
+maroon    = "#ffcbc5"
+peach     = "#ccdeb3"
+teal      = "#d9c4a0"
+sky       = "#f0d4a1"
+sapphire  = "#9ce4e0"
+lavender  = "#5bf29a"
 
 # Text shades
 text      = "#e2e2e2"
-subtext1  = "#e2e2e2"
+subtext1  = "#c6c6c6"
 subtext0  = "#919191"
 
 # Surface shades
