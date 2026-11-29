@@ -3,6 +3,16 @@ set -g fish_greeting
 
 set -gx EDITOR nvim
 
+set -g fish_color_normal normal
+set -g fish_color_command cyan
+set -g fish_color_param blue
+set -g fish_color_option blue
+set -g fish_color_quote green
+set -g fish_color_redirection magenta
+set -g fish_color_end white
+set -g fish_color_error red
+set -g fish_color_autosuggestion brblack
+
 zoxide init fish | source
 
 # Hook Starship prompt
