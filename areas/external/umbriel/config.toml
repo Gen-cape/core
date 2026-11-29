@@ -85,6 +85,18 @@ match.app_id = "^lantern-toss$"
 default_floating = true
 default_focused = true
 
+[[window_rule]]
+match.title = "^omni-radial$"
+default_floating = true
+default_focused = true
+border_width = 0
+border_effect = "off"
+window_effect = "off"
+corner_radius = 0
+shadow = false
+block_capture = true
+dim_behind = 0.1
+
 [keybinds]
 "Mod+Ctrl+S" = { action = "spawn sh -c 'satty-screenshot'", repeat = false }
 "Mod+Shift+G" = { action = "workspace-set-layout toggle", repeat = false }
@@ -121,7 +133,7 @@ default_focused = true
 "Mod+MouseMiddle" = "layout-scroll-drag"
 
 "Mod+Z" = { action = "spawn alacritty", repeat = false }
-"Mod+X" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
+# "Mod+X" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
 
 "Mod+Alt+S" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "Mod+Shift+A" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
