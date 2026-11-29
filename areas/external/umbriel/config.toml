@@ -100,7 +100,9 @@ default_focused = true
 "Mod+V" = "window-toggle-floating"
 "Mod+F" = "window-toggle-fullscreen"
 "Mod+R" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
-"Mod+Q" = { action = "spawn sh -c 'env -C ~/scripts ./\"$(fd -C ~/scripts -t f | noctalia dmenu)\"'", repeat = false }
+"Mod+Q" = { action = "spawn ~/scripts/.omni menu", repeat = false }
+"Mod+Alt+Q" = { action = "spawn ~/scripts/.omni arm", repeat = false }
+"Mod+Alt+Tab" = { action = "spawn ~/scripts/.omni cycle", repeat = false }
 "Mod+T" = { action = "config-reload", repeat = false }
 "Mod+E" = { action = "spawn ghostty -e yazi", repeat = false }
 "Mod+H" = { action = "spawn wooz --invert-scroll --map-close q", repeat = false }
@@ -155,17 +157,27 @@ default_focused = true
 "Mod+Shift+8" = "window-move-to-workspace-silent 8"
 "Mod+Shift+9" = "window-move-to-workspace-silent 9"
 
-"Mod+Alt+H" = { action = "spawn sh -c 'hijacker-ctl toggle'", repeat = false }
-"Mod+Alt+0" = { action = "spawn pkill hijacker", repeat = false }
-"Mod+Alt+1" = { action = "spawn sh -c 'hijacker-ctl clever-play 1'", repeat = false }
-"Mod+Alt+2" = { action = "spawn sh -c 'hijacker-ctl clever-play 2'", repeat = false }
-"Mod+Alt+3" = { action = "spawn sh -c 'hijacker-ctl clever-play 3'", repeat = false }
-"Mod+Alt+4" = { action = "spawn sh -c 'hijacker-ctl clever-play 4'", repeat = false }
-"Mod+Alt+5" = { action = "spawn sh -c 'hijacker-ctl clever-play 5'", repeat = false }
-"Mod+Alt+6" = { action = "spawn sh -c 'hijacker-ctl clever-play 6'", repeat = false }
-"Mod+Alt+7" = { action = "spawn sh -c 'hijacker-ctl clever-play 7'", repeat = false }
-"Mod+Alt+8" = { action = "spawn sh -c 'hijacker-ctl clever-play 8'", repeat = false }
-"Mod+Alt+9" = { action = "spawn sh -c 'hijacker-ctl clever-play 9'", repeat = false }
+"Mod+Alt+H" = { action = "spawn hijacker-ctl toggle", repeat = false }
+"Mod+Alt+0" = { action = "spawn ~/scripts/.omni kill", repeat = false }
+"Mod+Alt+1" = "spawn ~/scripts/.omni slot 1"
+"Mod+Alt+2" = "spawn ~/scripts/.omni slot 2"
+"Mod+Alt+3" = "spawn ~/scripts/.omni slot 3"
+"Mod+Alt+4" = "spawn ~/scripts/.omni slot 4"
+"Mod+Alt+5" = "spawn ~/scripts/.omni slot 5"
+"Mod+Alt+6" = "spawn ~/scripts/.omni slot 6"
+"Mod+Alt+7" = "spawn ~/scripts/.omni slot 7"
+"Mod+Alt+8" = "spawn ~/scripts/.omni slot 8"
+"Mod+Alt+9" = "spawn ~/scripts/.omni slot 9"
+
+"Mod+Ctrl+1" = { action = "spawn ~/scripts/.omni toggle 1", repeat = false }
+"Mod+Ctrl+2" = { action = "spawn ~/scripts/.omni toggle 2", repeat = false }
+"Mod+Ctrl+3" = { action = "spawn ~/scripts/.omni toggle 3", repeat = false }
+"Mod+Ctrl+4" = { action = "spawn ~/scripts/.omni toggle 4", repeat = false }
+"Mod+Ctrl+5" = { action = "spawn ~/scripts/.omni toggle 5", repeat = false }
+"Mod+Ctrl+6" = { action = "spawn ~/scripts/.omni toggle 6", repeat = false }
+"Mod+Ctrl+7" = { action = "spawn ~/scripts/.omni toggle 7", repeat = false }
+"Mod+Ctrl+8" = { action = "spawn ~/scripts/.omni toggle 8", repeat = false }
+"Mod+Ctrl+9" = { action = "spawn ~/scripts/.omni toggle 9", repeat = false }
 
 "XF86AudioRaiseVolume" = "spawn pamixer -i 5 --allow-boost --set-limit 200"
 "XF86AudioLowerVolume" = "spawn pamixer -d 5 --allow-boost --set-limit 200"
