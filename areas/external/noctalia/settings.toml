@@ -163,7 +163,7 @@ keyboard_layout = false
 panel_position = "center"
 
 [plugins]
-enabled = [ "noctalia/bongocat", "noctalia/notes", "noctalia/kaomoji", "noctalia/wallhaven" ]
+enabled = [ "noctalia/bongocat", "noctalia/kaomoji", "noctalia/wallhaven" ]
 
 [shell]
 font_family = "DepartureMono Nerd Font Mono"
@@ -220,13 +220,13 @@ wallpaper_scheme = "m3-rainbow"
     ]
 
 [wallpaper.default]
-path = "/home/john/Pictures/wallhaven-d8k5rm.jpg"
+path = "/home/john/Pictures/wallhaven-21epym.jpg"
 
 [wallpaper.last]
-path = "/home/john/Pictures/wallhaven-d8k5rm.jpg"
+path = "/home/john/Pictures/wallhaven-21epym.jpg"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/john/Pictures/wallhaven-d8k5rm.jpg"
+path = "/home/john/Pictures/wallhaven-21epym.jpg"
 
 [[wallpaper.favorite]]
 palette_source = "wallpaper"
