@@ -1,0 +1,133 @@
+;; (include virtualkeys.kbd)
+
+(defvirtualkeys
+  ;; =========================================================================
+  ;; LETTERS
+  ;; =========================================================================
+  vk-a a  vk-b b  vk-c c  vk-d d  vk-e e  vk-f f  vk-g g  vk-h h  vk-i i
+  vk-j j  vk-k k  vk-l l  vk-m m  vk-n n  vk-o o  vk-p p  vk-q q  vk-r r
+  vk-s s  vk-t t  vk-u u  vk-v v  vk-w w  vk-x x  vk-y y  vk-z z
+
+  ;; =========================================================================
+  ;; NUMBERS & PUNCTUATION
+  ;; =========================================================================
+  vk-1 1  vk-2 2  vk-3 3  vk-4 4  vk-5 5  vk-6 6  vk-7 7  vk-8 8  vk-9 9  vk-0 0
+  vk-grv grv      ;; ` ~
+  vk-min -        ;; - _
+  vk-eql =        ;; = +
+  vk-lbrc [       ;; [ {
+  vk-rbrc ]       ;; ] }
+  vk-bsls \       ;; \ |
+  vk-scln ;       ;; ; :
+  vk-apos '       ;; ' "
+  vk-comm ,       ;; , <
+  vk-dot .        ;; . >
+  vk-slsh /       ;; / ?
+
+  ;; =========================================================================
+  ;; WHITESPACE, EDITING & LOCK KEYS
+  ;; =========================================================================
+  vk-spc spc
+  vk-ret ret
+  vk-tab tab
+  vk-bspc bspc
+  vk-del del
+  vk-ins ins
+  vk-esc esc
+  vk-caps caps
+  vk-slck slck
+  vk-nlck nlck
+  vk-prtsc prtsc
+  vk-pause pause
+  vk-menu menu
+
+  ;; =========================================================================
+  ;; MODIFIERS
+  ;; =========================================================================
+  vk-lsft lsft
+  vk-rsft rsft
+  vk-lctl lctl
+  vk-rctl rctl
+  vk-lalt lalt
+  vk-ralt ralt    ;; AltGr on international layouts
+  vk-lmet lmet    ;; Super / Win / Cmd
+  vk-rmet rmet
+
+  ;; =========================================================================
+  ;; NAVIGATION & ARROWS
+  ;; =========================================================================
+  vk-up up
+  vk-down down
+  vk-left left
+  vk-rght rght
+  vk-home home
+  vk-end end
+  vk-pgup pgup
+  vk-pgdn pgdn
+
+  ;; =========================================================================
+  ;; FUNCTION KEYS (F1 - F24)
+  ;; =========================================================================
+  vk-f1 f1    vk-f2 f2    vk-f3 f3    vk-f4 f4    vk-f5 f5    vk-f6 f6
+  vk-f7 f7    vk-f8 f8    vk-f9 f9    vk-f10 f10  vk-f11 f11  vk-f12 f12
+  vk-f13 f13  vk-f14 f14  vk-f15 f15  vk-f16 f16  vk-f17 f17  vk-f18 f18
+  vk-f19 f19  vk-f20 f20  vk-f21 f21  vk-f22 f22  vk-f23 f23  vk-f24 f24
+
+  ;; =========================================================================
+  ;; NUMPAD
+  ;; =========================================================================
+  vk-kp0 kp0  vk-kp1 kp1  vk-kp2 kp2  vk-kp3 kp3  vk-kp4 kp4
+  vk-kp5 kp5  vk-kp6 kp6  vk-kp7 kp7  vk-kp8 kp8  vk-kp9 kp9
+  vk-kprt kprt    ;; Numpad Enter
+  vk-kp+ kp+      ;; Numpad Plus
+  vk-kp- kp-      ;; Numpad Minus
+  vk-kp* kp*      ;; Numpad Multiply
+  vk-kp/ kp/      ;; Numpad Divide
+  vk-kp. kp.      ;; Numpad Decimal
+
+  ;; =========================================================================
+  ;; MEDIA, VOLUME & SYSTEM CONTROLS
+  ;; =========================================================================
+  vk-volu volu
+  vk-vold vold
+  vk-mute mute
+  vk-pp pp        ;; Play / Pause
+  vk-next next    ;; Next Track
+  vk-prev prev    ;; Previous Track
+  vk-stop (arbitrary-code 166)
+  vk-brup brup    ;; Brightness Up
+  vk-brdn brdn    ;; Brightness Down
+
+  ;; =========================================================================
+  ;; MOUSE BUTTONS (Holdable via press/release; clickable via tap)
+  ;; =========================================================================
+  vk-mlft mlft    ;; Left button
+  vk-mmid mmid    ;; Middle button
+  vk-mrgt mrgt    ;; Right button
+  vk-mfwd mfwd    ;; Forward button
+  vk-mbck mbck    ;; Backward button
+
+  ;; =========================================================================
+  ;; MOUSE WHEEL (Repeats continuously while held via press -> release)
+  ;; Format: (mwheel-<dir> <interval-ms> <distance>)
+  ;; =========================================================================
+  vk-mwu (mwheel-up 50 120)
+  vk-mwd (mwheel-down 50 120)
+  vk-mwl (mwheel-left 50 120)
+  vk-mwr (mwheel-right 50 120)
+
+  ;; =========================================================================
+  ;; MOUSE MOVEMENT (Moves continuously while held via press -> release)
+  ;; Format: (movemouse-<dir> <interval-ms> <pixels>)
+  ;; =========================================================================
+  vk-ms-up   (movemouse-up 10 5)
+  vk-ms-down (movemouse-down 10 5)
+  vk-ms-left (movemouse-left 10 5)
+  vk-ms-rght (movemouse-right 10 5)
+
+  ;; =========================================================================
+  ;; EMERGENCY CLEANUP
+  ;; =========================================================================
+  vk-release-all release-all-vkeys
+  vk-autoclick (macro-repeat 10 mlft)
+)

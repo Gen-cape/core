@@ -178,7 +178,7 @@ block_capture = true
 "Mod+Alt+H" = { action = "spawn hijacker-ctl toggle", repeat = false }
 "Mod+Alt+0" = { action = "spawn ~/scripts/.fuda kill", repeat = false }
 "Mod+Alt+1" = "spawn ~/scripts/.fuda slot 1"
-"Alt+x" = "spawn ~/scripts/.fuda slot 1"
+# "Alt+x" = "spawn ~/scripts/.fuda slot 1"
 "Mod+Alt+2" = "spawn ~/scripts/.fuda slot 2"
 "Mod+Alt+3" = "spawn ~/scripts/.fuda slot 3"
 "Mod+Alt+4" = "spawn ~/scripts/.fuda slot 4"
