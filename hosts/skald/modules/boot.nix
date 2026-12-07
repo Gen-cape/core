@@ -1,35 +1,20 @@
-{pkgs, ...}: let
-  sidoniaTheme = pkgs.stdenvNoCC.mkDerivation {
-    pname = "sidonia-grub-theme-t4-1080p";
-    version = "1.1.0";
-
-    src = pkgs.fetchFromGitHub {
-      owner = "Aleph1-9012";
-      repo = "Sidonia";
-      rev = "ecc568e5dc45996e287ff19bf245569744e7e941";
-      hash = "sha256-DDvIr86GWdc60XRsHYtHzfAJybktDWoPG2qc74PB8nY=";
-    };
-
-    dontBuild = true;
-
-    installPhase = ''
-      runHook preInstall
-      mkdir -p "$out"
-      cp -r themes/T4/1080p/. "$out/"
-      runHook postInstall
-    '';
-  };
-in {
+{
   boot = {
-    loader.grub = {
-      enable = true;
-      efiSupport = true;
-      efiInstallAsRemovable = true;
-      device = "nodev";
+    loader = {
+      timeout = 1;
+      limine = {
+        enable = true;
+        efiSupport = true;
+        efiInstallAsRemovable = true;
+        maxGenerations = 10;
 
-      gfxmodeEfi = "1920x1080";
-      theme = sidoniaTheme;
-      font = "${sidoniaTheme}/fonts/sidonia-t4-1080p.pf2";
+        style = {
+          wallpapers = [];
+          interface = {
+            helpHidden = true;
+          };
+        };
+      };
     };
 
     consoleLogLevel = 3;
@@ -42,7 +27,6 @@ in {
       "udev.log_priority=3"
     ];
 
-    supportedFilesystems = ["ntfs"];
     tmp.cleanOnBoot = true;
   };
 }
