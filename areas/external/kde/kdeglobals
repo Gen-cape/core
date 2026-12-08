@@ -1,33 +1,3 @@
-[General]
-ColorScheme=noctalia
-Name=noctalia
-TerminalApplication=ghostty
-shadeSortColumn=true
-
-[Icons]
-Theme=breeze-dark
-
-[KDE]
-colorScheme=noctalia
-contrast=4
-widgetStyle=Breeze
-
-[KFileDialog Settings]
-Allow Expansion=false
-Automatically select filename extension=true
-Breadcrumb Navigation=false
-Decoration position=2
-Show Full Path=false
-Show Inline Previews=true
-Show Speedbar=true
-Show hidden files=false
-Sort by=Name
-Sort directories first=true
-Sort hidden files last=false
-Sort reversed=false
-Speedbar Width=177
-View Style=DetailTree
-
 [ColorEffects:Disabled]
 Color=14,14,14
 ColorAmount=0
@@ -159,6 +129,36 @@ ForegroundNeutral=166,204,223
 ForegroundNormal=226,226,226
 ForegroundPositive=166,204,223
 ForegroundVisited=207,233,218
+
+[General]
+ColorScheme=noctalia
+Name=noctalia
+TerminalApplication=ghostty
+shadeSortColumn=true
+
+[Icons]
+Theme=breeze-dark
+
+[KDE]
+colorScheme=noctalia
+contrast=4
+widgetStyle=Breeze
+
+[KFileDialog Settings]
+Allow Expansion=false
+Automatically select filename extension=true
+Breadcrumb Navigation=false
+Decoration position=2
+Show Full Path=false
+Show Inline Previews=true
+Show Speedbar=true
+Show hidden files=false
+Sort by=Name
+Sort directories first=true
+Sort hidden files last=false
+Sort reversed=false
+Speedbar Width=177
+View Style=DetailTree
 
 [WM]
 activeBackground=0,81,58
