@@ -125,7 +125,6 @@ block_capture = true
 "Mod+E" = { action = "spawn ghostty -e yazi", repeat = false }
 "Mod+H" = { action = "spawn wooz --invert-scroll --map-close q", repeat = false }
 "Mod+O" = { action = "spawn alacritty -e nvim ~/.config/umbriel/config.toml", repeat = false }
-"Mod+l" = "spawn sh -c 'xargs umbriel msg < ~/umbriel-test'"
 
 "Mod+Left" = "window-focus-left"
 "Mod+Right" = "window-focus-right"
@@ -206,7 +205,7 @@ block_capture = true
 "Print" = { action = "spawn sh -c 'grim - | wl-copy'", repeat = false }
 
 # "Alt+C" = "spawn kanata msg -p 7070 act-on-fake-key vk-mlft tap"
-"Alt+C" = "spawn kanata msg -p 7070 act-on-fake-key vk-autoclick toggle"
+# "Alt+C" = "spawn kanata msg -p 7070 act-on-fake-key vk-autoclick toggle"
 # "Alt+D" = "spawn kanata msg -p 7070 act-on-fake-key vk-release-all tap"
 
 # "Alt+D" = "spawn ~/scripts/.fuda slot 1"
