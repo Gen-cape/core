@@ -1,5 +1,5 @@
 [include.optional]
-files = ["~/.config/umbriel/binds.toml"]
+files = ["~/.config/umbriel/exp.toml"]
 
 [general]
 mod_key = "Super"
