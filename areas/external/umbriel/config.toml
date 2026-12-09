@@ -102,6 +102,12 @@ match.app_id = "^noctalia.*"
 match.title = "dmenu"
 block_capture = true
 
+[[scratchpad]]
+name = "yeet"
+hide_when_empty = true
+# modal = false
+# sticky = true
+
 [keybinds]
 "Mod+Ctrl+S" = { action = "spawn sh -c 'satty-screenshot'", repeat = false }
 "Mod+Shift+G" = { action = "workspace-set-layout toggle", repeat = false }
@@ -160,9 +166,9 @@ block_capture = true
 "Mod+8" = "workspace-switch 8"
 "Mod+9" = "workspace-switch 9"
 
-"Mod+D" = "scratchpad-toggle"
-"Mod+Shift+D" = "window-toggle-scratchpad"
-"Mod+A" = "scratchpad-window-show-next"
+"Mod+D" = "scratchpad-toggle yeet"
+"Mod+Shift+D" = "window-toggle-scratchpad yeet"
+"Mod+A" = "scratchpad-window-show-next yeet"
 
 "Mod+Shift+1" = "window-move-to-workspace-silent 1"
 "Mod+Shift+2" = "window-move-to-workspace-silent 2"
