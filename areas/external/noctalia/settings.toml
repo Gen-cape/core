@@ -8,25 +8,14 @@ enable_overdrive = true
 
 [bar.default]
 capsule = true
-center = [ "group:g4", "clock", "cat", "notifications" ]
+center = [ "group:g4", "clock", "cat" ]
 concave_edge_corners = false
 end = [ "group:g2", "network", "battery", "group:g3" ]
 font_family = "DepartureMono Nerd Font Mono"
 padding = 10
 radius = 8
-start = [ "launcher", "bar", "workspaces", "group:g1" ]
+start = [ "launcher", "workspaces" ]
 thickness = 28
-
-    [[bar.default.capsule_group]]
-    accordion = true
-    accordion_direction = "end"
-    border_width = 1.5
-    enabled = true
-    fill = "surface_container"
-    id = "g1"
-    members = [ "notes", "wallpaper", "wallhaven", "kaomoji", "ambient-sounds" ]
-    opacity = 0.78000000000000003
-    padding = 6.0
 
     [[bar.default.capsule_group]]
     accordion = true
@@ -36,7 +25,7 @@ thickness = 28
     fill = "surface_container"
     id = "g2"
     members = [ "volume", "input_volume", "brightness", "bluetooth", "power_profile", "indicator" ]
-    opacity = 0.78000000000000003
+    opacity = 0.77999997138977051
     padding = 6.0
 
     [[bar.default.capsule_group]]
@@ -47,7 +36,7 @@ thickness = 28
     fill = "surface_container"
     id = "g3"
     members = [ "tray", "session", "control-center" ]
-    opacity = 0.84999999999999998
+    opacity = 0.85000002384185791
     padding = 6.0
 
     [[bar.default.capsule_group]]
@@ -58,7 +47,7 @@ thickness = 28
     fill = "surface_container"
     id = "g4"
     members = [ "media", "audio_visualizer" ]
-    opacity = 0.84999999999999998
+    opacity = 0.85000002384185791
     padding = 6.0
 
 [desktop_widgets]
@@ -234,14 +223,8 @@ path = "/home/john/Pictures/wallhaven-vp23lp.png"
 theme_mode = "dark"
 wallpaper_scheme = "m3-rainbow"
 
-[widget.ambient-sounds]
-type = "reaperhound/ambient-sounds:ambient-sounds"
-
 [widget.audio_visualizer]
 enabled = true
-
-[widget.bar]
-type = "noctalia/umbriel-companion:bar"
 
 [widget.cat]
 audio_spectrum = true
@@ -263,24 +246,20 @@ glyph = "snowflake"
 [widget.indicator]
 type = "detluck/performance-plus:indicator"
 
-[widget.kaomoji]
-type = "noctalia/kaomoji:kaomoji"
+[widget.launcher]
+enabled = true
 
 [widget.media]
 hide_when_no_media = true
 show_progress = true
 
 [widget.network]
+glyph_position = "before"
+peek = true
 show_vpn_label = true
-
-[widget.notes]
-type = "noctalia/notes:notes"
 
 [widget.notifications]
 hide_when_no_unread = true
-
-[widget.wallhaven]
-type = "noctalia/wallhaven:wallhaven"
 
 [widget.workspaces]
 labels_only_when_occupied = false
