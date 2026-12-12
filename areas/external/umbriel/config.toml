@@ -206,15 +206,16 @@ hide_when_empty = true
 "XF86AudioRaiseVolume" = "spawn pamixer -i 5 --allow-boost --set-limit 200"
 "XF86AudioLowerVolume" = "spawn pamixer -d 5 --allow-boost --set-limit 200"
 "XF86AudioMute" = { action = "spawn pamixer -t", repeat = false }
+"Mod+XF86AudioMute" = { action = "spawn noctalia msg mic-mute", repeat = false }
 "XF86MonBrightnessUp" = "spawn brightnessctl -c backlight s 5%+"
 "XF86MonBrightnessDown" = "spawn brightnessctl -c backlight s 5%-"
 "Print" = { action = "spawn sh -c 'grim - | wl-copy'", repeat = false }
 
-# "Alt+C" = "spawn kanata msg -p 7070 act-on-fake-key vk-mlft tap"
+# "Alt+C" = "spawn kanata msg -p 7070 act-on-fake-key vk-mrgt tap"
 # "Alt+C" = "spawn kanata msg -p 7070 act-on-fake-key vk-autoclick toggle"
 # "Alt+D" = "spawn kanata msg -p 7070 act-on-fake-key vk-release-all tap"
 
 # "Alt+D" = "spawn ~/scripts/.fuda slot 1"
-"Alt+D" = "spawn noctalia msg mic-mute"
+# "Alt+D" = "spawn noctalia msg mic-mute"
 
 
