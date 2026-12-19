@@ -25,7 +25,7 @@ thickness = 28
     fill = "surface_container"
     id = "g2"
     members = [ "volume", "input_volume", "brightness", "bluetooth", "power_profile", "indicator" ]
-    opacity = 0.77999997138977051
+    opacity = 0.7799999713897705
     padding = 6.0
 
     [[bar.default.capsule_group]]
@@ -36,7 +36,7 @@ thickness = 28
     fill = "surface_container"
     id = "g3"
     members = [ "tray", "session", "control-center" ]
-    opacity = 0.85000002384185791
+    opacity = 0.8500000238418579
     padding = 6.0
 
     [[bar.default.capsule_group]]
@@ -47,7 +47,7 @@ thickness = 28
     fill = "surface_container"
     id = "g4"
     members = [ "media", "audio_visualizer" ]
-    opacity = 0.85000002384185791
+    opacity = 0.8500000238418579
     padding = 6.0
 
 [desktop_widgets]
@@ -209,13 +209,13 @@ wallpaper_scheme = "m3-rainbow"
     ]
 
 [wallpaper.default]
-path = "/home/john/Pictures/wallhaven-21epym.jpg"
+path = "/home/john/Pictures/wallhaven-vp23lp.png"
 
 [wallpaper.last]
-path = "/home/john/Pictures/wallhaven-21epym.jpg"
+path = "/home/john/Pictures/wallhaven-vp23lp.png"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/john/Pictures/wallhaven-21epym.jpg"
+path = "/home/john/Pictures/wallhaven-vp23lp.png"
 
 [[wallpaper.favorite]]
 palette_source = "wallpaper"
@@ -238,7 +238,7 @@ anchor = true
 color = "#ECE5D8"
 format = "⟨ %a ✦ %d %b ⟩ ∷「%H:%M」//·"
 icon_color = "#E3B342"
-scale = 1.1499999999999999
+scale = 1.15
 
 [widget.control-center]
 glyph = "snowflake"
