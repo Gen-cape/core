@@ -1,0 +1,2 @@
+[preview]
+revision_command = ["show", "--color", "always", "--stat", "--color-words", "-r", "$change_id"]

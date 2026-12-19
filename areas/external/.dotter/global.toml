@@ -31,6 +31,7 @@ default_target_type = "symbolic"
 "umbriel" = "~/.config/umbriel"
 "nix/subs.conf" = "~/subs.conf"
 "nix/config.nix" = "~/.config/nixpkgs/config.nix"
+"jjui" = "~/.config/jjui"
 # DONT FORGET TO UPDATE THESE!!!!!!!!!!!
 
 
