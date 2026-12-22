@@ -170,15 +170,15 @@ hide_when_empty = true
 "Mod+Shift+D" = "window-toggle-scratchpad yeet"
 "Mod+A" = "scratchpad-window-show-next yeet"
 
-"Mod+Shift+1" = "window-move-to-workspace-silent 1"
-"Mod+Shift+2" = "window-move-to-workspace-silent 2"
-"Mod+Shift+3" = "window-move-to-workspace-silent 3"
-"Mod+Shift+4" = "window-move-to-workspace-silent 4"
-"Mod+Shift+5" = "window-move-to-workspace-silent 5"
-"Mod+Shift+6" = "window-move-to-workspace-silent 6"
-"Mod+Shift+7" = "window-move-to-workspace-silent 7"
-"Mod+Shift+8" = "window-move-to-workspace-silent 8"
-"Mod+Shift+9" = "window-move-to-workspace-silent 9"
+"Mod+Shift+1" = "window-move-to-workspace-silent --index 1"
+"Mod+Shift+2" = "window-move-to-workspace-silent --index 2"
+"Mod+Shift+3" = "window-move-to-workspace-silent --index 3"
+"Mod+Shift+4" = "window-move-to-workspace-silent --index 4"
+"Mod+Shift+5" = "window-move-to-workspace-silent --index 5"
+"Mod+Shift+6" = "window-move-to-workspace-silent --index 6"
+"Mod+Shift+7" = "window-move-to-workspace-silent --index 7"
+"Mod+Shift+8" = "window-move-to-workspace-silent --index 8"
+"Mod+Shift+9" = "window-move-to-workspace-silent --index 9"
 
 "Mod+Alt+H" = { action = "spawn hijacker-ctl toggle", repeat = false }
 "Mod+Alt+0" = { action = "spawn ~/scripts/.fuda kill", repeat = false }
